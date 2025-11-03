@@ -1,0 +1,11 @@
+# Framework principal
+fastapi[standard]
+
+# Ferramentas de Qualidade e Teste
+pytest
+pytest-mock
+black
+flake8
+
+# Biblioteca HTTP para consumir APIs externas
+requests
